@@ -1,0 +1,9 @@
+[project]
+name = "vc-waterfall"
+version = "0.1.0"
+description = "VC exit waterfall calculator with exact arithmetic and invariant tests"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
