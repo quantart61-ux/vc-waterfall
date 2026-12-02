@@ -1,0 +1,8 @@
+{
+  "common_shares": 8000000,
+  "series": [
+    { "name": "Seed", "shares": 1000000, "invested": "1000000", "seniority": 3 },
+    { "name": "A", "shares": 2000000, "invested": "5000000", "seniority": 2, "participating": true, "cap": "3" },
+    { "name": "B", "shares": 1500000, "invested": "12000000", "seniority": 1, "multiple": "1.5" }
+  ]
+}
